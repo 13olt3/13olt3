@@ -1,5 +1,12 @@
-## Hi there 👋
+Full stack web developer based in Melb. Australia.
+Lived in Japan for 5 years as an English teacher.
 
+Design and build full websites.
+My main stack is React, NodeJS, Express and Mongo/PosgreSQL.
+
+Big fan of badminton, cycling and reading.
+
+Check out my pinned projects for the work I have done.
 <!--
 **13olt3/13olt3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
